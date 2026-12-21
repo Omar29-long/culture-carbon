@@ -1,0 +1,12 @@
+[project]
+name = "culturecarbon"
+version = "0.1.0"
+description = "Comptage carbone et comparaison de scénarios pour cycles d'expositions"
+requires-python = ">=3.10"
+dependencies = ["pandas", "streamlit", "plotly"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
