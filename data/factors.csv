@@ -1,0 +1,21 @@
+key,category,label,unit,kgco2e_per_unit,source,status
+freight_air,transport_oeuvres,Fret aérien,tonne.km,0.60,Ordre de grandeur DEFRA/ADEME,A_VERIFIER
+freight_sea,transport_oeuvres,Fret maritime conteneur,tonne.km,0.016,Ordre de grandeur DEFRA/ADEME,A_VERIFIER
+freight_road,transport_oeuvres,Fret routier longue distance,tonne.km,0.10,Ordre de grandeur DEFRA/ADEME,A_VERIFIER
+flight_short,deplacements,Vol court/moyen courrier,passager.km,0.23,Ordre de grandeur DEFRA/ADEME,A_VERIFIER
+flight_long,deplacements,Vol long courrier,passager.km,0.17,Ordre de grandeur DEFRA/ADEME,A_VERIFIER
+train,deplacements,Train,passager.km,0.005,Ordre de grandeur ADEME,A_VERIFIER
+car,deplacements,Voiture thermique,km,0.19,Ordre de grandeur ADEME,A_VERIFIER
+hotel_night,deplacements,Nuit d'hôtel,nuit,25.0,Ordre de grandeur ADEME,A_VERIFIER
+electricity_fr,energie_lieux,Électricité France,kWh,0.052,Ordre de grandeur ADEME,A_VERIFIER
+electricity_eu,energie_lieux,Électricité moyenne européenne,kWh,0.25,Ordre de grandeur AEE,A_VERIFIER
+wood,scenographie,Bois,kg,0.5,Ordre de grandeur Base Empreinte,A_VERIFIER
+steel,scenographie,Acier,kg,2.5,Ordre de grandeur Base Empreinte,A_VERIFIER
+aluminium,scenographie,Aluminium,kg,9.0,Ordre de grandeur Base Empreinte,A_VERIFIER
+paper_print,communication,Papier imprimé (catalogue),kg,1.2,Ordre de grandeur Base Empreinte,A_VERIFIER
+meal_beef,alimentation,Repas avec boeuf,repas,7.0,Ordre de grandeur ADEME,A_VERIFIER
+meal_chicken,alimentation,Repas avec volaille,repas,1.6,Ordre de grandeur ADEME,A_VERIFIER
+meal_veg,alimentation,Repas végétarien,repas,0.5,Ordre de grandeur ADEME,A_VERIFIER
+commute_car,commuting,Trajet domicile-travail voiture,km,0.19,Ordre de grandeur ADEME,A_VERIFIER
+commute_transit,commuting,Trajet domicile-travail transport en commun,km,0.05,Ordre de grandeur ADEME,A_VERIFIER
+service_spend,prestataires,Prestations achetées (méthode monétaire),euro,0.25,Ratio monétaire générique,A_VERIFIER
